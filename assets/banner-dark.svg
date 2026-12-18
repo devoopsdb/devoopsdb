@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Murad Hajizada — Forward-Deployed Engineer">
+  <defs>
+    <radialGradient id="glow" cx="18%" cy="0%" r="80%">
+      <stop offset="0%" stop-color="#1f6feb" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#1f6feb" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.2" fill="#8b949e" fill-opacity="0.22"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="280" fill="#0d1117"/>
+  <rect width="1200" height="280" fill="url(#dots)"/>
+  <rect width="1200" height="280" fill="url(#glow)"/>
+  <rect x="0" y="279" width="1200" height="1" fill="#30363d"/>
+
+  <!-- Gantt motif -->
+  <g opacity="0.9">
+    <path d="M 1000 100 C 1030 100 1030 138 1060 138" fill="none" stroke="#8b949e" stroke-opacity="0.45" stroke-width="2"/>
+    <path d="M 1130 138 C 1160 138 1150 176 1170 176" fill="none" stroke="#8b949e" stroke-opacity="0.45" stroke-width="2"/>
+    <path d="M 1020 176 C 1040 176 1050 214 1070 214" fill="none" stroke="#8b949e" stroke-opacity="0.45" stroke-width="2"/>
+    <rect x="820" y="80" width="180" height="40" rx="8" fill="#1f6feb" fill-opacity="0.9"/>
+    <rect x="1000" y="118" width="130" height="40" rx="8" fill="#3fb950" fill-opacity="0.9"/>
+    <rect x="900" y="156" width="120" height="40" rx="8" fill="#a371f7" fill-opacity="0.9"/>
+    <rect x="850" y="194" width="170" height="40" rx="8" fill="#d29922" fill-opacity="0.9"/>
+    <rect x="1070" y="214" width="60" height="20" rx="6" fill="#f778ba" fill-opacity="0.8"/>
+  </g>
+
+  <!-- Text -->
+  <text x="64" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" letter-spacing="3.5" fill="#58a6ff">FORWARD-DEPLOYED ENGINEER</text>
+  <text x="62" y="158" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="58" font-weight="700" fill="#e6edf3">Murad Hajizada</text>
+  <text x="64" y="202" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#8b949e">industrial operations · offline software · AI that ships</text>
+  <text x="64" y="240" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#6e7681">Baku, Azerbaijan · Remote · Travel ready</text>
+</svg>
