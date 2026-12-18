@@ -18,14 +18,14 @@
 
 I work inside a manufacturing plant. I see how production data moves: from the ERP BOM to the recipe, to the workstation, to the schedule on the line. Then I build the software that carries it.
 
-Most of what I ship runs offline on Windows, next to the machines, where there is no cloud and no room for downtime. I also put AI where it removes real work: candidate screening, document extraction, retrieval over technical documentation.
+What makes the difference is context: I know the process, the data and the people who will use the tool. I also put AI where it removes real work — candidate screening, document extraction, retrieval over technical documentation — and skip it where it does not.
 
 Hand me a messy operation. I will learn it, ship a tool the team actually uses, and leave documentation behind.
 
 ## What I do
 
 - **Learn the process.** I sit with operators, engineers and managers, map how work really happens, and write the rules down before writing code.
-- **Build the tool.** Desktop, web or a service. Offline-first when the plant needs it: SQLite, local models, no cloud dependency.
+- **Build the tool.** Desktop, web or a service — whatever fits the workflow and the constraints around it.
 - **Ship to production.** Installers, signed auto-updates, release pipelines, changelogs, tests. Software that survives a shift.
 - **Put AI to work.** RAG over technical documentation, resume screening, OCR and VLM extraction pipelines, measured by the work they remove.
 
@@ -59,7 +59,7 @@ Screens resumes against vacancy requirements and builds an evidence-backed short
 `Python` · `FastAPI` · `SQLAlchemy` · `React 19` · `Tauri 2`
 
 ### med
-**Offline medical office for a school** · `private`
+**Medical office for a school** · `private`
 
 A school nurse's office in one desktop app: visits, medicine dispensing, temperature, diagnosis, first aid and "sent home" tracking.
 
@@ -73,7 +73,7 @@ A school nurse's office in one desktop app: visits, medicine dispensing, tempera
 ### Rack
 **Inventory and distribution of marketing materials** · `public` · [repo](https://github.com/devoopsdb/Rack)
 
-Offline stock management for journals, brochures, posters and branded gifts. Built to replace the legacy StockDesk app.
+Stock management for journals, brochures, posters and branded gifts. Built to replace the legacy StockDesk app.
 
 - Catalog with cover images (validated, resized, thumbnails), low-stock and out-of-stock status, search and filters.
 - Atomic stock movements: replenish, issue to a recipient, over-issue blocked in the UI and the backend.
@@ -85,7 +85,7 @@ Offline stock management for journals, brochures, posters and branded gifts. Bui
 
 ## More work
 
-- **StockDesk** — offline warehouse and stock management · .NET 10, WPF, SQLite, `az-Latn-AZ` localization · [public](https://github.com/devoopsdb/StockDesk)
+- **StockDesk** — warehouse and stock management · .NET 10, WPF, SQLite, `az-Latn-AZ` localization · [public](https://github.com/devoopsdb/StockDesk)
 - **Cable Reels Calculator** — reel capacity, net/gross weights, bending radius and transport feasibility · Django, Bootstrap · [public](https://github.com/devoopsdb/Cable-Reels-Calculator)
 - **Cablonix** — cable construction and layer calculations · Python, Streamlit
 - **catalite** — multi-tenant product catalogs for social-media sellers · .NET 10, PostgreSQL, Redis, Telegram and WhatsApp bots, transactional outbox
@@ -102,7 +102,7 @@ Offline stock management for journals, brochures, posters and branded gifts. Bui
 - **Spec first.** Requirements, design and tasks are written before code: `openspec/`, `AGENTS.md`, design docs.
 - **Test where it pays.** 700+ test files across the projects: xUnit, cargo test, Vitest, pytest.
 - **Release discipline.** Keep a Changelog, SemVer, release scripts, signed auto-updates.
-- **AI-assisted engineering.** Every repo ships with agent instructions; local models where data cannot leave the machine.
+- **AI-assisted engineering.** Every repo ships with agent instructions and specs; I use AI agents to move faster and still review every change.
 
 ## Contact
 
