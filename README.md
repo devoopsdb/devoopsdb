@@ -16,7 +16,7 @@
 
 ## Hi, I'm Murad
 
-I work inside a cable manufacturing plant. I see how production data moves: from the ERP BOM to the recipe, to the workstation, to the schedule on the line. Then I build the software that carries it.
+I work inside a manufacturing plant. I see how production data moves: from the ERP BOM to the recipe, to the workstation, to the schedule on the line. Then I build the software that carries it.
 
 Most of what I ship runs offline on Windows, next to the machines, where there is no cloud and no room for downtime. I also put AI where it removes real work: candidate screening, document extraction, retrieval over technical documentation.
 
@@ -50,9 +50,11 @@ Desktop app that turns ERP recipes into a real production schedule. Imports reci
 
 Screens resumes against vacancy requirements and builds an evidence-backed shortlist. Runs as a desktop app with a FastAPI backend.
 
-- Resume ingestion (PDF, DOCX), evidence extraction, candidate deduplication, vacancy metadata.
+- Resume ingestion (PDF, DOCX, TXT), evidence extraction, candidate deduplication, vacancy metadata.
 - Outlook import, screening results, shortlist workflow.
 - 260+ test files, CI, release pipeline, auto-update.
+
+<img src="assets/stp-agent-screen.png" width="100%" alt="STP-Agent resume upload screen: 110 uploaded, 93 accepted, 17 rejected">
 
 `Python` · `FastAPI` · `SQLAlchemy` · `React 19` · `Tauri 2`
 
@@ -63,6 +65,8 @@ A school nurse's office in one desktop app: visits, medicine dispensing, tempera
 
 - Reports with KPIs, top medicines and students, temperature buckets, activity by weekday and hour — aggregated in Rust.
 - Excel export, Chart.js charts, 80+ test files, CI, signed auto-update.
+
+<img src="assets/med-reports.png" width="100%" alt="med reports: medicine usage, visits, reasons, temperature, dynamics, activity">
 
 `Tauri 2` · `Rust` · `Svelte 5` · `SQLite` · `Chart.js`
 
@@ -75,17 +79,16 @@ Offline stock management for journals, brochures, posters and branded gifts. Bui
 - Atomic stock movements: replenish, issue to a recipient, over-issue blocked in the UI and the backend.
 - 70+ test files, CI, signed auto-update.
 
+<img src="assets/rack-reports.png" width="100%" alt="Rack reports: most issued items, top recipients, stock by category, movement dynamics">
+
 `Tauri 2` · `Rust` · `Svelte 5` · `TypeScript` · `SQLite`
 
 ## More work
 
 - **StockDesk** — offline warehouse and stock management · .NET 10, WPF, SQLite, `az-Latn-AZ` localization · [public](https://github.com/devoopsdb/StockDesk)
-- **CableSpeedLog** — production-time calculator fed by ERP BOM XML (finished goods and semi-finished recipes) · .NET 10, WPF, EF Core · [public](https://github.com/devoopsdb/CableSpeedLog)
 - **Cable Reels Calculator** — reel capacity, net/gross weights, bending radius and transport feasibility · Django, Bootstrap · [public](https://github.com/devoopsdb/Cable-Reels-Calculator)
 - **Cablonix** — cable construction and layer calculations · Python, Streamlit
-- **sanagawa-platform** — ERP / MES / CRM modular monolith · ASP.NET Core (.NET 10), PostgreSQL, two Angular apps
 - **catalite** — multi-tenant product catalogs for social-media sellers · .NET 10, PostgreSQL, Redis, Telegram and WhatsApp bots, transactional outbox
-- **openJobScout** — job scraping and extraction pipeline with VLM-based OCR · Python
 - **commit-vault** — VS Code extension: Conventional Commits from local Ollama models with secret sanitization · TypeScript · [public](https://github.com/devoopsdb/commit-vault)
 
 ## Stack
